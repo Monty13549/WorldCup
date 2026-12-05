@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:32:14+00:00",
+  "updated_at": "2026-12-05T18:38:12+00:00",
   "match_count": 104,
   "upcoming_count": 0,
   "matches": [
@@ -1432,7 +1432,7 @@
       "completed": true
     },
     {
-      "stage": "third_place",
+      "stage": "final",
       "date": "2026-07-18",
       "time": "5:00 p.m. UTC−4",
       "stadium": "Hard Rock Stadium",
